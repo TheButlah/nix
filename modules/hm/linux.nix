@@ -21,5 +21,6 @@ lib.mkIf pkgs.stdenv.isLinux {
 
   home.packages = [
     (fromFile "rmbcm" ../../scripts/rmbcm.sh)
+    (fromFile "rmbtint" ../../scripts/rmbtint.sh)
   ];
 }
