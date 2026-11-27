@@ -384,6 +384,13 @@
         modulePath = ./machines/ryan-rvn/configuration.nix;
         homeManagerCfg = ./machines/ryan-rvn/home.nix;
       };
+      nixosConfigurations."ryan-fw" = nixosConfig {
+        username = "ryan";
+        hostname = "ryan-fw";
+        system = "x86_64-linux";
+        modulePath = ./machines/ryan-fw/configuration.nix;
+        homeManagerCfg = ./machines/ryan-fw/home.nix;
+      };
       nixosConfigurations."ryan-asahi" = nixosAsahiConfig {
         username = "ryan";
         modulePath = ./machines/ryan-asahi/configuration.nix;
