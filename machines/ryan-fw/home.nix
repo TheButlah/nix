@@ -19,6 +19,7 @@ in
   home.packages = with pkgs; [
     nixgl.nixGLIntel
     nixgl.nixVulkanIntel
+    unityhub
   ];
 
   programs.git.settings.user = {
