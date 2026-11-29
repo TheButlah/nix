@@ -26,6 +26,7 @@ in
     ./nvidia.nix
     ./selfhosting.nix
     ./ssh.nix
+    ./steam.nix
     ./streaming.nix
     ./systemd-boot.nix
     ./virtualization.nix
