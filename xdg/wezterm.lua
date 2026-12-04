@@ -18,9 +18,19 @@ end
 -- config.window_decorations = "RESIZE | INTEGRATED_BUTTONS"
 config.window_decorations = "NONE"
 config.enable_tab_bar = false
+
 config.window_padding = { left = 0, right = 0, top = "0.2cell", bottom = "0.2cell" }
-config.font_size = 17.0
+config.font_size = 15.0
+config.font = wezterm.font("MesloLGM Nerd Font", { weight = "Regular" })
+
+config.window_background_opacity = 0.95
+config.colors = {
+    foreground = "#d8d8d8",
+    background = "#181818",
+}
+
 config.audible_bell = "Disabled"
+config.window_close_confirmation = "NeverPrompt"
 
 config.keys = {
 	-- Currently, F20 appears to be bugged, so this config doesn't take affect.
