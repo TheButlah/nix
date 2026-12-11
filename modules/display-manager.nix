@@ -63,6 +63,10 @@ in
     (mkIf (cfg.windowManager == "niri") {
       programs.niri.enable = true;
 
+      # Niri needs an authentication agent for Polkit prompts, including
+      # 1Password's system authentication and fingerprint enrollment.
+      security.soteria.enable = true;
+
       # niri-session re-execs itself through an unqualified `bash`, but greetd's
       # default service PATH does not include bash.
       systemd.services.greetd.path = [ pkgs.bash ];
