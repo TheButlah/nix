@@ -8,9 +8,6 @@
 #  disko.devices.disk.main.device = "/dev/nvme0n1";
 # }
 {
-  # ChatGPT: Systemd in initrd is required for TPM/FIDO options in crypttab to work
-  boot.initrd.systemd.enable = true;
-
   disko.devices = {
     disk = {
       linux = {
