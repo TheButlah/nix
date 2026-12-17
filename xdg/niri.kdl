@@ -310,6 +310,8 @@ window-rule {
     // You can get away with just app-id="wezterm" if you want.
     match app-id=r#"^org\.wezfurlong\.wezterm$"#
     default-column-width {}
+    // Keep the focus ring behind borderless WezTerm from hiding transparency.
+    draw-border-with-background false
 }
 
 // Open the Firefox picture-in-picture player as floating by default.

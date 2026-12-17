@@ -24,6 +24,8 @@ config.font_size = 15.0
 config.font = wezterm.font("MesloLGM Nerd Font", { weight = "Regular" })
 
 config.window_background_opacity = 0.95
+-- Match Alacritty's transparent_background_colors for application backgrounds.
+config.text_background_opacity = config.window_background_opacity
 config.colors = {
     foreground = "#d8d8d8",
     background = "#181818",
