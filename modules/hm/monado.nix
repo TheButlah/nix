@@ -11,8 +11,7 @@ let
   # cfg is a typical convention.
   cfg = config.thebutlah."${modname}";
 
-  inherit (pkgs.stdenv) isDarwin;
-  inherit (pkgs.stdenv) isLinux;
+  inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
 
   inherit (lib) mkIf mkEnableOption mkDefault;
 

@@ -136,8 +136,7 @@
               default = true;
               description = "Whether to enable ${name}.";
             };
-          isLinux = pkgs.stdenv.isLinux;
-          isDarwin = pkgs.stdenv.isDarwin;
+          inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
           nixGLWrap =
             pkg:
             pkgs.runCommand "${pkg.name}-nixgl-wrapper" { } ''

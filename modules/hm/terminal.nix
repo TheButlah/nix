@@ -13,8 +13,7 @@ let
   # cfg is a typical convention.
   cfg = config.thebutlah."${modname}";
 
-  inherit (pkgs.stdenv) isDarwin;
-  inherit (pkgs.stdenv) isLinux;
+  inherit (pkgs.stdenv.hostPlatform) isDarwin;
   inherit (lib)
     mkIf
     mkEnableOption
@@ -82,7 +81,7 @@ in
       enableCompletion = true;
       oh-my-zsh.enable = true;
       initContent =
-        (lib.optionalString pkgs.stdenv.isDarwin ''
+        (lib.optionalString isDarwin ''
           eval "$(/opt/homebrew/bin/brew shellenv)"
         '')
         + ''

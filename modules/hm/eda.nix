@@ -13,8 +13,7 @@ let
   # cfg is a typical convention.
   cfg = config.thebutlah."${modname}";
 
-  inherit (pkgs.stdenv) isDarwin;
-  inherit (pkgs.stdenv) isLinux;
+  inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
   homeDirectory = if isDarwin then "/Users/${username}" else "/home/${username}";
 
   inherit (lib)

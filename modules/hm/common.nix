@@ -9,8 +9,7 @@
   ...
 }:
 let
-  inherit (pkgs.stdenv) isDarwin;
-  inherit (pkgs.stdenv) isLinux;
+  inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
   stripSlash = lib.removeSuffix "/";
   homeDirectory = stripSlash (if isDarwin then "/Users/${username}" else "/home/${username}");
 in

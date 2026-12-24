@@ -5,14 +5,13 @@
   ...
 }:
 let
-  inherit (pkgs.stdenv) isDarwin;
-  inherit (pkgs.stdenv) isLinux;
+  inherit (pkgs.stdenv.hostPlatform) isLinux isDarwin;
 
   # see https://ertt.ca/nix/shell-scripts/
   fromFile = name: path: (pkgs.writeScriptBin name (builtins.readFile path));
   fromStr = name: str: (pkgs.writeScriptBin name ("#!/bin/sh \n" + str + " $@"));
 in
-lib.mkIf pkgs.stdenv.isLinux {
+lib.mkIf isLinux {
   # Noise suppression etc
   services.easyeffects.enable = true;
 
