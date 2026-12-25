@@ -168,7 +168,7 @@ in
     steam.enable = true;
     ollama = {
       enable = true;
-      cuda = true;
+      backend = "cuda";
     };
   };
   services.ollama.host = "100.94.243.29";
