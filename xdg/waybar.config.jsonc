@@ -8,12 +8,15 @@
 		// "width": 1280, // Waybar width
 		"spacing": 4, // Gaps between modules (4px)
 		// Choose the order of the modules
-		"modules-left": ["sway/workspaces", "cava", "sway/mode", "sway/scratchpad"],
-		"modules-center": ["niri/window"],
-		"modules-right": [
+		"modules-left": [
+			"cava",
 			"mpris",
+			"bluetooth",
 			"custom/darkmode",
 			"idle_inhibitor",
+		],
+		"modules-center": ["niri/window"],
+		"modules-right": [
 			"load",
 			"wireplumber",
 			"backlight",
@@ -60,6 +63,15 @@
 				"on-click-right": "mode",
 			},
 		},
+		"bluetooth": {
+			"format": "",
+			"format-off": "󰂲",
+			"format-disabled": "󰂲",
+			"format-connected": "󰂱 {num_connections}",
+			"tooltip-format": "Bluetooth {status}",
+			"on-click": "if bluetoothctl show | grep -q 'Powered: yes'; then bluetoothctl power off; else bluetoothctl power on; fi",
+			"on-click-right": "blueman-manager",
+		},
 		"mpris": {
 			"format": " {status_icon} {dynamic}",
 			"interval": 1,
@@ -73,13 +85,13 @@
 			"ignored-players": ["firefox"],
 		},
 		"custom/darkmode": {
-		  "format": "{text}",
-		  "return-type": "json",
-		  "exec": "gnome-color status",
-		  "on-click": "gnome-color toggle",
-		  "interval": "once",
-		  "signal": 9,
-		  "tooltip": true
+			"format": "{text}",
+			"return-type": "json",
+			"exec": "gnome-color status",
+			"on-click": "gnome-color toggle",
+			"interval": "once",
+			"signal": 9,
+			"tooltip": true,
 		},
 		"idle_inhibitor": {
 			"format": "{icon}",

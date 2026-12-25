@@ -56,6 +56,9 @@ in
           picocom
           probe-rs-tools
           devcontainer
+
+          taplo
+          prettierd
         ]
         ++ lib.optionals cfg.go [
           go
