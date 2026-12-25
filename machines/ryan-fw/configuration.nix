@@ -138,11 +138,13 @@ in
     vulkan-tools
     wezterm
     wget
+    nvtopPackages.intel
   ];
 
   services.ollama = {
     enable = true;
-    package = pkgs.unstable.ollama;
+    package = pkgs.unstable.ollama-vulkan;
+    environmentVariables.OLLAMA_IGPU_ENABLE = "1";
   };
 
   thebutlah = {
@@ -160,7 +162,10 @@ in
       enable = true;
       windowManager = "niri";
     };
-    streaming.enable = true;
+    streaming = {
+      enable = true;
+      sunshine = true;
+    };
     systemdBoot.secureBoot = true;
     steam.enable = true;
   };

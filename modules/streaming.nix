@@ -27,6 +27,7 @@ in
   options.thebutlah.${modname} = {
     enable = mkEnableOption modname;
     droidcam = mkDisableOption "droidcam";
+    sunshine = mkEnableOption "sunshine";
   };
 
   config = mkIf cfg.enable {
@@ -40,6 +41,12 @@ in
       ++ lib.optionals cfg.droidcam [
         pkgs.obs-studio-plugins.droidcam-obs
       ];
+    };
+    services.sunshine = {
+      enable = cfg.sunshine;
+      autoStart = false;
+      capSysAdmin = true;
+      openFirewall = true;
     };
   };
 }
