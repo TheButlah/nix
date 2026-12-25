@@ -110,6 +110,10 @@ in
       OPENCODE_ENABLE_EXA = mkIf cfg.ai "1";
     };
 
+    home.shellAliases = mkIf cfg.ai {
+      ocl = "ollama launch opencode --model";
+    };
+
     xdg.enable = true;
     xdg.configFile = {
       "mods/mods.yml" = mkIf cfg.ai {
