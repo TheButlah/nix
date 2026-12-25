@@ -1,20 +1,32 @@
 {
-  "$schema": "https://opencode.ai/config.json",
-  "provider": {
-    "ollama": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "Ollama (local)",
-      "options": {
-        "baseURL": "http://{env:OLLAMA_HOST}:11434/v1"
-      },
-      "models": {
-        "qwen3.8:27b": {
-          "name": "Qwen 3.8 27B (dense)"
-        },
+	"$schema": "https://opencode.ai/config.json",
+	"websearch": false,
+	"mcp": {
+		"servers": {
+			"kagi": {
+				"type": "remote",
+				"url": "https://mcp.kagi.com/mcp",
+				"oauth": {
+					"client_id": "393794653092071821"
+				}
+			}
+		}
+	},
+	"provider": {
+		"ollama": {
+			"npm": "@ai-sdk/openai-compatible",
+			"name": "Ollama (local)",
+			"options": {
+				"baseURL": "http://{env:OLLAMA_HOST}:11434/v1"
+			},
+			"models": {
+				"qwen3.8:27b": {
+					"name": "Qwen 3.8 27B (dense)"
+				},
 				"qwen4:35b-a3b-q4_K_M": {
 					"name": "Qwen 4 35B-A3B (MoE)"
 				}
-      }
-    }
-  }
+			}
+		}
+	}
 }
