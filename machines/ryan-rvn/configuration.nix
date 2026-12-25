@@ -140,11 +140,6 @@ in
     wget
   ];
 
-  services.ollama = {
-    enable = true;
-    package = pkgs.unstable.ollama;
-  };
-
   thebutlah = {
     # monado.enable = true;
     # selfhosting.enable = true;
@@ -163,6 +158,11 @@ in
     streaming.enable = true;
     systemdBoot.secureBoot = true;
     kolide.enable = true;
+    ollama = {
+      enable = true;
+      backend = "vulkan";
+      igpu = true;
+    };
   };
 
   # This option defines the first version of NixOS you have installed on this particular machine,

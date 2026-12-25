@@ -139,11 +139,6 @@ in
     wget
   ];
 
-  services.ollama = {
-    enable = true;
-    package = pkgs.unstable.ollama;
-  };
-
   thebutlah = {
     # monado.enable = true;
     # selfhosting.enable = true;

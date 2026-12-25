@@ -156,11 +156,6 @@ in
     XRT_COMPOSITOR_COMPUTE = "1";
   };
 
-  services.ollama = {
-    enable = true;
-    package = pkgs.unstable.ollama-vulkan;
-  };
-
   thebutlah = {
     vpn.enable = true;
     inhibitor = {
@@ -173,6 +168,10 @@ in
       autologin = true;
     };
     streaming.enable = true;
+    ollama = {
+      enable = true;
+      backend = "vulkan";
+    };
   };
   services.zerotierone.enable = true;
 

@@ -141,12 +141,6 @@ in
     nvtopPackages.intel
   ];
 
-  services.ollama = {
-    enable = true;
-    package = pkgs.unstable.ollama-vulkan;
-    environmentVariables.OLLAMA_IGPU_ENABLE = "1";
-  };
-
   thebutlah = {
     # monado.enable = true;
     # selfhosting.enable = true;
@@ -168,6 +162,11 @@ in
     };
     systemdBoot.secureBoot = true;
     steam.enable = true;
+    ollama = {
+      enable = true;
+      backend = "vulkan";
+      igpu = true;
+    };
   };
 
   # This option defines the first version of NixOS you have installed on this particular machine,

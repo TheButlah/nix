@@ -10,7 +10,10 @@
       "models": {
         "qwen3.8:27b": {
           "name": "Qwen 3.8 27B (dense)"
-        }
+        },
+				"qwen4:35b-a3b-q4_K_M": {
+					"name": "Qwen 4 35B-A3B (MoE)"
+				}
       }
     }
   }

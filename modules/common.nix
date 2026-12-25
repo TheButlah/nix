@@ -23,6 +23,7 @@ in
     ./monado.nix
     ./nix-ld.nix
     ./nvidia.nix
+    ./ollama.nix
     ./selfhosting.nix
     ./ssh.nix
     ./steam.nix
