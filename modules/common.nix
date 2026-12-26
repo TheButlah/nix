@@ -29,6 +29,7 @@ in
     ./steam.nix
     ./streaming.nix
     ./systemd-boot.nix
+    ./torrents.nix
     ./virtualization.nix
     ./vpn.nix
     ./xremap.nix
