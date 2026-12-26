@@ -151,6 +151,10 @@ in
 
   thebutlah = {
     monado.enable = true;
+    music = {
+      enable = true;
+      navidrome = true;
+    };
     # selfhosting.enable = true;
     vpn = {
       enable = true;

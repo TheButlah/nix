@@ -21,6 +21,7 @@ in
     ./inhibitor.nix
     ./kolide.nix
     ./monado.nix
+    ./music.nix
     ./nix-ld.nix
     ./nvidia.nix
     ./ollama.nix

@@ -29,7 +29,6 @@ in
   thebutlah = {
     _1password.enable = true;
     developer.enable = true;
-    music.enable = true;
     social.enable = true;
     terminal = {
       enable = true;

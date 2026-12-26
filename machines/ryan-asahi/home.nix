@@ -33,7 +33,6 @@ in
       opencomposite = true;
       # xrizer = true; # currently broken
     };
-    music.enable = true;
     social.enable = true;
     terminal = {
       enable = true;

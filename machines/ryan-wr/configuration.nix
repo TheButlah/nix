@@ -141,6 +141,7 @@ in
 
   thebutlah = {
     # monado.enable = true;
+    music.enable = true;
     # selfhosting.enable = true;
     vpn.enable = true;
     inhibitor = {

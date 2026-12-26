@@ -20,7 +20,6 @@ in
     ./developer.nix
     ./linux.nix
     ./monado.nix
-    ./music.nix
     ./social.nix
     ./terminal.nix
     ./wayland.nix

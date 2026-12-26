@@ -24,7 +24,6 @@
       enable = true;
       xrizer = true;
     };
-    music.enable = true;
     social.enable = true;
     terminal = {
       enable = true;
